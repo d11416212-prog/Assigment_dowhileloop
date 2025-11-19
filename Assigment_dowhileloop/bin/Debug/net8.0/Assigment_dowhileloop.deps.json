@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Assigment_dowhileloop/1.0.0": {
+        "runtime": {
+          "Assigment_dowhileloop.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Assigment_dowhileloop/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

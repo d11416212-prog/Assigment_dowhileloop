@@ -1,0 +1,14 @@
+C:\Users\Administrator\Desktop\Assigment_dowhileloop\obj\Debug\net8.0\Assigment_dowhileloop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\Assigment_dowhileloop\obj\Debug\net8.0\Assigment_dowhileloop.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\Assigment_dowhileloop\obj\Debug\net8.0\Assigment_dowhileloop.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\Assigment_dowhileloop\obj\Debug\net8.0\Assigment_dowhileloop.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\Assigment_dowhileloop\bin\Debug\net8.0\Assigment_dowhileloop.exe
+C:\Users\Administrator\Desktop\Assigment_dowhileloop\bin\Debug\net8.0\Assigment_dowhileloop.deps.json
+C:\Users\Administrator\Desktop\Assigment_dowhileloop\bin\Debug\net8.0\Assigment_dowhileloop.runtimeconfig.json
+C:\Users\Administrator\Desktop\Assigment_dowhileloop\bin\Debug\net8.0\Assigment_dowhileloop.dll
+C:\Users\Administrator\Desktop\Assigment_dowhileloop\bin\Debug\net8.0\Assigment_dowhileloop.pdb
+C:\Users\Administrator\Desktop\Assigment_dowhileloop\obj\Debug\net8.0\Assigment_dowhileloop.dll
+C:\Users\Administrator\Desktop\Assigment_dowhileloop\obj\Debug\net8.0\refint\Assigment_dowhileloop.dll
+C:\Users\Administrator\Desktop\Assigment_dowhileloop\obj\Debug\net8.0\Assigment_dowhileloop.pdb
+C:\Users\Administrator\Desktop\Assigment_dowhileloop\obj\Debug\net8.0\Assigment_dowhileloop.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\Assigment_dowhileloop\obj\Debug\net8.0\ref\Assigment_dowhileloop.dll
